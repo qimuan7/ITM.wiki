@@ -1,1 +1,19 @@
-Welcome to the ITM wiki!
+<img width="700" height="288" alt="LocalGrid-ITM-HeadImage" src="https://github.com/user-attachments/assets/d9030b0b-b84d-4a26-8717-53ab466d17db" />
+
+# 歡迎查看 ITM 說明 ! / Welcome to ITM Wiki !
+
+### 說明文檔會有以下內容 / The Wiki contains the following content:
+
+1. ITM 的使用方法 / ITM 's usage guide:
+
+2. ITM 開發 / ITM's Development
+
+3. iTunes 本地音樂庫建立參考 / Reference: setup ur offline iTunes-music-library
+
+### 說明文檔會有繁體中文和英文, 請根據你的語言選擇
+
+[zh] 爲中文, [en] 爲英文, 比如: [zh] 示例指引 / [en] example guide
+
+### The Wiki available in zh-Hant and English. Choose by the tag in the front of the name.
+
+[zh] in Chinese, [en] in English, such as: [zh] 示例指引 / [en] example guide
