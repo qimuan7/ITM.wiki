@@ -1,6 +1,6 @@
 <img width="700" height="288" alt="LocalGrid-ITM-HeadImage" src="https://github.com/user-attachments/assets/d9030b0b-b84d-4a26-8717-53ab466d17db" />
 
-# 歡迎查看 ITM 說明 !
+# 歡迎查看 ITM 說明 ! / Welcome to ITM Wiki !
 
 ### 說明文檔會有以下內容:
 
@@ -12,11 +12,13 @@
 
 ### 說明文檔會有繁體中文和英文, 請根據你的語言選擇
 
-[zh] 爲中文, [en] 爲英文, 比如: [zh] 示例指引 / [en] example guide
+- [zh] 爲中文
+
+- [en] 爲英文
+
+比如: [zh] 示例指引 / [en] example guide
 
 ---
-
-# Welcome to ITM Wiki !
 
 ### The Wiki contains the following content:
 
@@ -28,4 +30,8 @@
 
 ### The Wiki available in zh-Hant and English. Choose by the tag in the front of the name.
 
-[zh] in Chinese, [en] in English, such as: [zh] 示例指引 / [en] example guide
+- [zh] in Chinese
+
+- [en] in English
+
+such as: [zh] 示例指引 / [en] example guide
