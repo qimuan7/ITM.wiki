@@ -36,6 +36,8 @@
 
 - [en] in English
 
+> (Translation, maybe sth wrong)
+
 such as: [zh] 示例指引 / [en] example guide
 
 ### [C] The images of the songs shown in this WIKI are for demonstration purposes only. The songs, cover, lyrics and other content belong to the song's author.
