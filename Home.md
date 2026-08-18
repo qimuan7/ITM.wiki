@@ -18,6 +18,8 @@
 
 比如: [zh] 示例指引 / [en] example guide
 
+### 說明文檔中的圖片所展示的歌曲僅供演示功能, 該歌曲, 封面, 歌詞, 及其它內容均屬歌曲作者
+
 ---
 
 ### The Wiki contains the following content:
@@ -35,3 +37,5 @@
 - [en] in English
 
 such as: [zh] 示例指引 / [en] example guide
+
+### The images of the songs shown in this WIKI are for demonstration purposes only. The songs, cover, lyrics and other content belong to the song's author.
