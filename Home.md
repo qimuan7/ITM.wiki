@@ -2,7 +2,7 @@
 
 # 歡迎查看 ITM 說明 ! / Welcome to ITM Wiki !
 
-### 說明文檔會有以下內容:
+### [A] 說明文檔會有以下內容:
 
 1. ITM 的使用方法
 
@@ -10,7 +10,7 @@
 
 3. iTunes 本地音樂庫建立參考
 
-### 說明文檔會有繁體中文和英文, 請根據你的語言選擇
+### [B] 說明文檔會有繁體中文和英文, 請根據你的語言選擇
 
 - [zh] 爲中文
 
@@ -18,11 +18,11 @@
 
 比如: [zh] 示例指引 / [en] example guide
 
-### 說明文檔中的圖片所展示的歌曲僅供演示功能, 該歌曲, 封面, 歌詞, 及其它內容均屬歌曲作者
+### [C] 說明文檔中的圖片所展示的歌曲僅供演示功能, 該歌曲, 封面, 歌詞, 及其它內容均屬歌曲作者
 
 ---
 
-### The Wiki contains the following content:
+### [A] The Wiki contains the following content:
 
 1. ITM 's usage guide
 
@@ -30,7 +30,7 @@
 
 3. Reference: setup ur offline iTunes-music-library
 
-### The Wiki available in zh-Hant and English. Choose by the tag in the front of the name.
+### [B] The Wiki available in zh-Hant and English. Choose by the tag in the front of the name.
 
 - [zh] in Chinese
 
@@ -38,4 +38,4 @@
 
 such as: [zh] 示例指引 / [en] example guide
 
-### The images of the songs shown in this WIKI are for demonstration purposes only. The songs, cover, lyrics and other content belong to the song's author.
+### [C] The images of the songs shown in this WIKI are for demonstration purposes only. The songs, cover, lyrics and other content belong to the song's author.
